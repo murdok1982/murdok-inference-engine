@@ -1,3 +1,11 @@
+<!-- MRDK-README-NOTICE -->
+> **MuRDoK · Aviso comercial** — Licencia detectada: **NOASSERTION**.  
+> Para licencias comerciales, soporte, despliegue privado o autorización: **gustavolobatoclara@gmail.com** · **+34 744 641 369**.  
+> Consulta LICENSE/NOTICE; si no concede uso comercial, se requiere autorización escrita.  
+> Este aviso no sustituye la licencia del repositorio ni los derechos de terceros.
+
+---
+
 # MuRDoK Inference Engine (MIE)
 
 > **High-performance local LLM inference runtime focused on reducing memory movement, optimizing cache locality, and maximizing tokens-per-second on consumer hardware.**
